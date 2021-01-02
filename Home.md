@@ -1,13 +1,13 @@
 This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targeting journal article submission by the end of the Quarter. There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The course primary course platform will be GitHub, with each student creating their own repository.
 
 ```
-T   3:00-4:20	FSH 213    
-Th	9:30-11:20	FSH 213
+T   3:00-4:20	   
+Th	9:30-11:20
 ```
 
 | Week <br> (slides)| Description | Reading |  Quiz & PP | Recordings
 | ------ | ----------- | ------ | ----------- | ---------- |
-| [zero](http://sr320.github.io/course-fish546-2021/00-Notes/) <br>   | [Biology](https://github.com/sr320/course-fish546-2021/blob/master/00-Notes/BioInfo_Intro.pdf), Course Framework, Getting set-up   |  Preface xiii-xxv; <br> How to Learn Bioinformatics 1-18; <br> Roberts and Gavery (2018) [_Opportunities in Functional Genomics: A Primer on Lab and Computational Aspects_](http://eagle.fish.washington.edu/whale/pub/jsr37309_1r8rd0.pdf) |  [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20) | [_video-Th_](https://washington.zoom.us/recording/play/GV78isNsuP0Zs_LjR7amhbbLb-KWN25Q4PLkxwK652LGRJ3HJt3KhOx5YEEkxNKT?continueMode=true)
+| [zero](http://sr320.github.io/course-fish546-2021/00-Notes/) <br>   | [Biology](https://github.com/sr320/course-fish546-2021/blob/master/00-Notes/BioInfo_Intro.pdf), Course Framework, [Getting set-up](https://github.com/sr320/course-fish546-2021/wiki#getting-started)   |  Preface xiii-xxv; <br> How to Learn Bioinformatics 1-18; <br> Roberts and Gavery (2018) [_Opportunities in Functional Genomics: A Primer on Lab and Computational Aspects_](http://eagle.fish.washington.edu/whale/pub/jsr37309_1r8rd0.pdf) |  [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20) | [_video-T_](link)
 | [one](http://sr320.github.io/course-fish546-2021/01-Notes/)  | [Bash](https://github.com/sr320/course-fish546-2021/blob/master/01-Notes/Tutorials/Navigating-commandline.md), version control, Project Set-up |  Setting Up and Managing a Bioinformatics Project 21-35; <br> Remedial Unix Shell 37-54 |  [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%201%22%20)
 | [two](http://sr320.github.io/course-fish546-2021/02-Notes/) | [Jupyter](https://github.com/sr320/course-fish546-2021/wiki#jupyter), [Annotation](https://github.com/sr320/fun-gen/blob/master/Jupyter/03-Local-Blast.ipynb)  | Retrieving Bioinformatics Data 109-124, Unix Data tools 125-168 | [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%202%22%20)|[_video-Th_](https://washington.zoom.us/recording/share/6BoS0ofwM0xuPoCfIACqF71K1BskKcZJoK9uOGgP6C-wIumekTziMw)
 | [three](http://sr320.github.io/course-fish546-2021/03-Notes/)   | Projects  |  Working with Sequence Data 339-354 | [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%203%22%20) | [_video-Tues_](https://washington.zoom.us/recording/share/UloEJy9leFG_pzMs_S7i5D9T7GJFSc3FBc12dK1eTsOwIumekTziMw) <br> [_video-Th_](https://washington.zoom.us/recording/share/pJdAWnCUFcze0ayorHuVsSQ2OtQnPulHJUya6xd4b5uwIumekTziMw)
@@ -54,8 +54,8 @@ Th	9:30-11:20	FSH 213
 
 ### Please review these webpages:
 
-* [Markdown](https://help.github.com/articles/markdown-basics/)
-* [Jupyter](https://jupyter.org/) -  formerly IPython Notebook
+* [Markdown](https://www.markdownguide.org/getting-started/)
+* [Jupyter](https://jupyter.org/)
 * [IGV](http://www.broadinstitute.org/igv/)
 
 
@@ -73,6 +73,11 @@ Any modern laptop should work fine. There will be some analysis that we will not
 ### Text Editors
 A good text editor will be very useful. There are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications.
 
+**Multi-Platform**
+
+- [Atom](https://atom.io/) (recommended)
+
+
 **Windows**
 
 - [Notepad++](http://notepad-plus-plus.org/)
@@ -81,7 +86,7 @@ A good text editor will be very useful. There are several built in options with 
 
 **Mac OS X**
 
-- [Text Wrangler](http://www.barebones.com/products/textwrangler/)
+- [bbedit](https://www.barebones.com/products/bbedit/)
 - [Sublime Text](http://www.sublimetext.com/)
 
 
@@ -99,6 +104,7 @@ We will use [Markdown](https://help.github.com/articles/markdown-basics/).  Belo
 
 **Multi-Platform**
 
+- [Atom](https://atom.io/) (recommended)
 - [Haroopad](http://pad.haroopress.com/)
 
 
@@ -113,7 +119,6 @@ We will use [Markdown](https://help.github.com/articles/markdown-basics/).  Belo
 
 **Mac OS X**
 
-- [Atom](https://atom.io/)
 - [Byword](http://bywordapp.com/)
 - [Mou](http://25.io/mou/)
 
@@ -126,6 +131,7 @@ We will be using the "command-line", specifically the Bash shell. Below is infor
 _Bash is a commonly-used shell that gives you the power to do simple tasks more quickly._
 
 **Windows**
+
 
 Download the Git for Windows [installer](https://git-for-windows.github.io/). Run the installer.  This will provide you with both Git and Bash in the Git Bash program.
 
@@ -172,12 +178,8 @@ We will be using GitHub, a Web-based Git repository hosting service. It offers d
 ---
 
 ### Jupyter
-Formerly IPython Notebook
 
-Installation instructions are available [here](http://jupyter.readthedocs.org/en/latest/install.html). If you are new to Python and Jupyter, it is recommended you use [Anaconda](http://jupyter.readthedocs.org/en/latest/install.html#if-you-are-new-to-python-and-jupyter).  
-
-
-
+Installation instructions are available [here](http://jupyter.readthedocs.org/en/latest/install.html).
 ---
 
 
@@ -208,7 +210,7 @@ You can download the binary files for your distribution from [CRAN](http://www.r
 
 #### Introductory R Material
 
-If you are new to R or would like a refresher have a look at the material for [Data Science for SAFS](https://sr320.github.io/course-fish497-2018/schedule/). And check out **R for Data Science** by Garrett Grolemund and Hadley Wickham. A version of the textbook is available free online: http://r4ds.had.co.nz/
+If you are new to R or would like a refresher have a look at the material for [Data Science for SAFS](https://sr320.github.io/course-fish497-2020/schedule/). And check out **R for Data Science** by Garrett Grolemund and Hadley Wickham. A version of the textbook is available free online: http://r4ds.had.co.nz/
 
 ---
 
