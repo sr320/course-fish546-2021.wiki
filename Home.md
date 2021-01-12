@@ -20,7 +20,7 @@ Th	9:30-11:20
 | eight | Holiday  |   💻 | No Questions |
 | [nine](~http://sr320.github.io/course-fish546-2016/09-Notes/)  | Visualize | Considering best ways to summarize your effort | [Questions](https://github.com/sr320/course-fish546-2021/milestone/9) |
 | ten  | Projects  | Presentations | [Questions](https://github.com/sr320/course-fish546-2021/milestone/11) |
-🔺 _subject to change based on guest availability_
+
 
 
 ## Textbook
