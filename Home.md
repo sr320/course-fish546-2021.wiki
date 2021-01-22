@@ -4,7 +4,9 @@ This course will teach core computing skills as well as project specific approac
 T   3:00-4:20	   
 Th	9:30-11:20
 ```
-**Please see Canvas for [Zoom Recordings](https://canvas.uw.edu/courses/1440070/external_tools/95443)** (_see Cloud Recordings tab_)
+**Please see Canvas for [Zoom Class Recordings](https://canvas.uw.edu/courses/1440070/external_tools/95443)** (_see Cloud Recordings tab_)
+
+**Please see YouTube for [Screencast Tutorials](https://www.youtube.com/playlist?list=PLCNCeK00xVPb2AisXOPWMCyNwnJCQr9kJ)
 
 
 | Week <br> (slides)| Description | Reading |  Quiz & PP |
