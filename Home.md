@@ -1,7 +1,7 @@
 This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targeting journal article submission by the end of the Quarter. There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The course primary course platform will be GitHub, with each student creating their own repository.
 
 ```
-T   3:00-4:20	   
+T   3:00-4:20	(Office Hours - using same Zoom URL)   
 Th	9:30-11:20
 ```
 **Please see Canvas for [Zoom Class Recordings](https://canvas.uw.edu/courses/1440070/external_tools/95443)** (_see Cloud Recordings tab_)
