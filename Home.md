@@ -1,12 +1,10 @@
 This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targeting journal article submission by the end of the Quarter. There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The course primary course platform will be GitHub, with each student creating their own repository.
 
 ```
-T   3:00-4:20	(Office Hours - using same Zoom URL)   
+T   3:00-4:20	   
 Th	9:30-11:20
 ```
-**Please see Canvas for [Zoom Class Recordings](https://canvas.uw.edu/courses/1440070/external_tools/95443)** (_see Cloud Recordings tab_)
-
-**Please see YouTube for [Screencast Tutorials](https://www.youtube.com/playlist?list=PLCNCeK00xVPb2AisXOPWMCyNwnJCQr9kJ)**
+**Please see Canvas for [Zoom Recordings](https://canvas.uw.edu/courses/1440070/external_tools/95443)** (_see Cloud Recordings tab_)
 
 
 | Week <br> (slides)| Description | Reading |  Quiz & PP |
@@ -14,9 +12,9 @@ Th	9:30-11:20
 | [zero](http://sr320.github.io/course-fish546-2021/00-Notes/) <br>   | [Biology](https://github.com/sr320/course-fish546-2021/blob/master/00-Notes/BioInfo_Intro.pdf), Course Framework, [Getting set-up](https://github.com/sr320/course-fish546-2021/wiki#getting-started)   |  Preface xiii-xxv; <br> How to Learn Bioinformatics 1-18; <br> Roberts and Gavery (2018) [_Opportunities in Functional Genomics: A Primer on Lab and Computational Aspects_](http://eagle.fish.washington.edu/whale/pub/jsr37309_1r8rd0.pdf) |  [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20) |
 | [one](http://sr320.github.io/course-fish546-2021/01-Notes/)  | [Bash](https://github.com/sr320/course-fish546-2021/blob/master/01-Notes/Tutorials/Navigating-commandline.md), version control, Project Set-up |  Setting Up and Managing a Bioinformatics Project 21-35; <br> Remedial Unix Shell 37-54 |  [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%201%22%20)
 | [two](http://sr320.github.io/course-fish546-2021/02-Notes/) | [Jupyter](https://github.com/sr320/course-fish546-2021/wiki#jupyter), [Annotation](https://github.com/sr320/fun-gen/blob/master/Jupyter/03-Local-Blast.ipynb)  | Retrieving Bioinformatics Data 109-124, Unix Data tools 125-168 | [Questions](https://github.com/sr320/course-fish546-2021/issues?q=is%3Aissue+milestone%3A%22Week+2%22+)|
-| [three](http://sr320.github.io/course-fish546-2021/03-Notes/)   | Projects, Git  |  Working with Sequence Data 339-354; Git for Scientists 67-83; Working with Remote Machines 57-66 | [Questions](https://github.com/sr320/course-fish546-2021/issues?q=is%3Aissue+milestone%3A%22Week+3%22) |
-| [four](http://sr320.github.io/course-fish546-2021/04-Notes/)  | Mox, FastQC  | xx | [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%204%22%20) |
-| five | cloud resources  | Working with Remote Machines 57-66 |  [Questions](https://github.com/sr320/course-fish546-2021/milestone/6) |
+| [three](http://sr320.github.io/course-fish546-2021/03-Notes/)   | Projects, Git  |  Working with Sequence Data 339-354; Git for Scientists 67-83; Working with Remote Machines 57-66 | [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%203%22%20) |
+| [four](http://sr320.github.io/course-fish546-2021/04-Notes/)  | Mox, FastQC  | Working with Alignment Data 355-383, | [Questions](https://github.com/sr320/course-fish546-2021/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%204%22%20) |
+| five | Just Projects  |  |  [Questions](https://github.com/sr320/course-fish546-2021/milestone/6) |
 | [six](http://sr320.github.io/course-fish546-2021/06-Notes/)   | R and find_xargs  | Bioinformatics Shell Scripting, Writing Pipelines 395-423 |[Questions](https://github.com/sr320/course-fish546-2021/milestone/7) |
 | [seven](http://sr320.github.io/course-fish546-2021/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2021/milestone/8) |
 | eight | Holiday  |   💻 | No Questions |
