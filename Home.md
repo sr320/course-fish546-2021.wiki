@@ -6,7 +6,7 @@ Th	9:30-11:20
 ```
 **Please see Canvas for [Zoom Recordings](https://canvas.uw.edu/courses/1440070/external_tools/95443)** (_see Cloud Recordings tab_)
 
-**Please see [Youtube for screencast tutorials](https://www.youtube.com/playlist?list=PLCNCeK00xVPb2AisXOPWMCyNwnJCQr9kJ)
+**Please see [Youtube for screencast tutorials](https://www.youtube.com/playlist?list=PLCNCeK00xVPb2AisXOPWMCyNwnJCQr9kJ)**
 
 | Week <br> (slides)| Description | Reading |  Quiz & PP |
 | ------ | ----------- | ------ | ----------- |
