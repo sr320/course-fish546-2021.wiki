@@ -15,7 +15,7 @@ Th	9:30-11:20
 | [two](http://sr320.github.io/course-fish546-2021/02-Notes/) | [Jupyter](https://github.com/sr320/course-fish546-2021/wiki#jupyter), [Annotation](https://github.com/sr320/fun-gen/blob/master/Jupyter/03-Local-Blast.ipynb)  | Retrieving Bioinformatics Data 109-124, Unix Data tools 125-168 | [Questions](https://github.com/sr320/course-fish546-2021/issues?q=is%3Aissue+milestone%3A%22Week+2%22+)|
 | [three](http://sr320.github.io/course-fish546-2021/03-Notes/)   | Projects, Git  |  Working with Sequence Data 339-354; Git for Scientists 67-83; Working with Remote Machines 57-66 | [Questions](https://github.com/sr320/course-fish546-2021/milestone/4) |
 | [four](http://sr320.github.io/course-fish546-2021/04-Notes/)  | [Mox](https://robertslab.github.io/resources/mox_Adding-a-User/), [FastQC](https://youtu.be/5LYnq84Pjzk), RNA-Seq  | Working with Alignment Data 355-383, | [Questions](https://github.com/sr320/course-fish546-2021/milestone/5) |
-| five | Just Projects  |  |  [Questions](https://github.com/sr320/course-fish546-2021/milestone/6) |
+| five | Just Projects  |  |  [Questions](https://github.com/sr320/course-fish546-2021/issues/69) |
 | [six](http://sr320.github.io/course-fish546-2021/06-Notes/)   | R and find_xargs  | Bioinformatics Shell Scripting, Writing Pipelines 395-423 |[Questions](https://github.com/sr320/course-fish546-2021/milestone/7) |
 | [seven](http://sr320.github.io/course-fish546-2021/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2021/milestone/8) |
 | eight | Very fun stuff |   💻 | Questions |
