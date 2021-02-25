@@ -19,8 +19,8 @@ Th	9:30-11:20
 | [six](http://sr320.github.io/course-fish546-2021/06-Notes/)   | R and find_xargs  | Bioinformatics Shell Scripting, Writing Pipelines 395-423 |[Questions](https://github.com/sr320/course-fish546-2021/milestone/7) |
 | [seven](http://sr320.github.io/course-fish546-2021/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2021/milestone/8) |
 | eight | Very fun stuff |   💻 | Questions |
-| [nine](~http://sr320.github.io/course-fish546-2016/09-Notes/)  | Visualize | Considering best ways to summarize your effort | [Questions](https://github.com/sr320/course-fish546-2021/milestone/9) |
-| ten  | Projects  | Presentations | [Questions](https://github.com/sr320/course-fish546-2021/milestone/11) |
+| [nine](~http://sr320.github.io/course-fish546-2016/09-Notes/)  | Visualize | Presentations | [Questions](https://github.com/sr320/course-fish546-2021/milestone/9) |
+
 
 
 
